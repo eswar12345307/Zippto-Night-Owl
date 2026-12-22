@@ -1,0 +1,140 @@
+[
+  [
+    {
+      "city": "Bengaluru",
+      "period": "Day",
+      "n": 48679,
+      "sales": 27962302.45,
+      "refunds": 511351.8,
+      "timely": 32350,
+      "pre": 4721095.363,
+      "fixed": 0
+    },
+    {
+      "city": "Bengaluru",
+      "period": "Night",
+      "n": 10070,
+      "sales": 4806626.25,
+      "refunds": 133805.16,
+      "timely": 8082,
+      "pre": 497384.2772,
+      "fixed": 515200.0
+    },
+    {
+      "city": "Gurugram",
+      "period": "Day",
+      "n": 25770,
+      "sales": 14882048.36,
+      "refunds": 266830.85,
+      "timely": 17061,
+      "pre": 2515802.1242,
+      "fixed": 0
+    },
+    {
+      "city": "Gurugram",
+      "period": "Night",
+      "n": 5239,
+      "sales": 2469618.56,
+      "refunds": 67463.41,
+      "timely": 4187,
+      "pre": 249820.0482,
+      "fixed": 515200.0
+    },
+    {
+      "city": "Hyderabad",
+      "period": "Day",
+      "n": 25581,
+      "sales": 14712791.02,
+      "refunds": 258966.2,
+      "timely": 17091,
+      "pre": 2484849.0072,
+      "fixed": 0
+    },
+    {
+      "city": "Hyderabad",
+      "period": "Night",
+      "n": 5061,
+      "sales": 2420228.8,
+      "refunds": 58201.1,
+      "timely": 4053,
+      "pre": 251303.8256,
+      "fixed": 515200.0
+    },
+    {
+      "city": "Mumbai",
+      "period": "Day",
+      "n": 44353,
+      "sales": 25506509.35,
+      "refunds": 466633.9,
+      "timely": 29634,
+      "pre": 4308567.2648,
+      "fixed": 0
+    },
+    {
+      "city": "Mumbai",
+      "period": "Night",
+      "n": 8973,
+      "sales": 4243680.65,
+      "refunds": 119528.61,
+      "timely": 7244,
+      "pre": 430778.4194,
+      "fixed": 515200.0
+    }
+  ],
+  [
+    {
+      "city": "Bengaluru",
+      "slots": 224,
+      "empty": 0,
+      "volume": 10070
+    },
+    {
+      "city": "Gurugram",
+      "slots": 224,
+      "empty": 0,
+      "volume": 5239
+    },
+    {
+      "city": "Hyderabad",
+      "slots": 224,
+      "empty": 0,
+      "volume": 5061
+    },
+    {
+      "city": "Mumbai",
+      "slots": 224,
+      "empty": 0,
+      "volume": 8973
+    }
+  ],
+  [
+    {
+      "experiment_group": "control",
+      "assigned": 20902,
+      "volume": 13589,
+      "rate": 0.6501291742416994,
+      "m2": 2.5479379963639843,
+      "cm": 40.298439871782605,
+      "c2": 11373.632302059821,
+      "repeats": 3685
+    },
+    {
+      "experiment_group": "free_delivery",
+      "assigned": 21098,
+      "volume": 15754,
+      "rate": 0.74670584889563,
+      "m2": 3.229310835150251,
+      "cm": 27.821053189875816,
+      "c2": 6396.611388754087,
+      "repeats": 4002
+    }
+  ],
+  [
+    {
+      "min(dt)": "2026-09-28",
+      "max(dt)": "2026-11-22",
+      "count(*)": 173726,
+      "sum(refund>0)": 5677
+    }
+  ]
+]

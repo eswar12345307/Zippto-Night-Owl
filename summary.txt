@@ -1,0 +1,3 @@
+AI-assisted SQLite analysis reconciles 340,249 raw rows and pairs all 12 answers with runnable queries.
+A Streamlit dashboard compares four cities and models the volume needed to cover overnight costs.
+The CFO memo weighs a 14.86% order lift against INR 12.48 less contribution per assigned user and proposes a follow-up test.
